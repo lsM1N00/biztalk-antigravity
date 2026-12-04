@@ -12,7 +12,7 @@
   - 프로그램 개요서: `개요서_업무말투변환기.md`
   - 제품 요구사항 명세서(실행 기준): `PRD_업무말투변환기.md`
 - **현재 저장소 상태**:
-  - 기획 문서(`PRD_업무말투변환기.md`, `개요서_업무말투변환기.md`) 및 `.agents/` 설정만 존재하는 초기 단계이며, `backend/` 및 `frontend/` 소스 코드는 아직 생성되지 않았습니다.
+  - STEP 1(환경 준비) 및 STEP 2(백엔드 구현: `backend/models/schemas.py`, `backend/prompts/templates.py`, `backend/services/tone_converter.py`, `backend/routers/convert.py`, `backend/main.py`)가 완료되어 로컬 서버 실행과 Solar-Pro4 연동 검증까지 마친 상태입니다. `frontend/`의 HTML/CSS/JS 소스 코드는 STEP 3에서 구현 예정입니다.
   - 루트의 `03_cu.jpg`는 개발 소스와 무관한 미추적(untracked) 이미지 파일이므로 수정·삭제·커밋하지 않습니다.
 
 ---
@@ -122,3 +122,4 @@ biztalk_antigravity/
 - 모든 변경사항이 발생하면 (예를 들어 기능이나 요구사항이 변경 되거나, 화면명세가 변경되거나, Source Code가 변경 되거나 라이브러리 버전이 변경되면) 관련된 markdown 문서들도 반드시 업데이트 합니다. 
 - 구현이 완료된 사항들은 `@PRD_업무말투변환기.md\2. 완료 체크리스트`에 모두 체크표시를 해서 완료 되었음을 반드시 표시하세요.
 - `@PRD_업무말투변환기.md\8. 단계별 구현 순서` 에서도 단계별로 구현이 완료되면 체크표시를 해서 완료 되었음을 반드시 표시하세요.
+- 이후 작성하는 모든 계획(plan) 파일은 프로젝트 루트 하위 `docs/plans/` 디렉토리에 작성합니다.
